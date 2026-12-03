@@ -11,7 +11,7 @@ description: >
   positions open, remote jobs, "are there any X jobs in <place>", look up this
   job posting.
 context: fork
-enabled: false  # LinkedIn's terms forbid automated access - ships opt-in; read "Personal use only" below before setting true
+enabled: true  # opted in for personal, low-volume use (LinkedIn ToS)
 allowed-tools: Bash(bun run .agents/skills/linkedin-search/cli/src/cli.ts *)
 ---
 
